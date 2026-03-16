@@ -1,0 +1,1 @@
+This repository contains basic Python programs that help beginners understand the fundamental concepts of Python programming. These programs are useful for students, beginners, and anyone starting their journey in Python.
